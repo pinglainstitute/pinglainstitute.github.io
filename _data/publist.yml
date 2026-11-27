@@ -180,9 +180,9 @@
 
 - title: "Multimodal Violence Understanding and Temporal Retrieval in Movies with Adaptive Audio-Visual Fusion"
   image:
-  description: 
+  description: In this study, we develop a framework for multimodal video understanding that classifies violence severity, predicts multiple violence types, and locates violent events in time. We combine temporally aligned visual and audio features extracted using pretrained encoders through attention based adaptive fusion, followed by Transformer based temporal modelling. 
   authors: Li, J.,Chandra, R.
-  link: In this study, we develop a framework for multimodal video understanding that classifies violence severity, predicts multiple violence types, and locates violent events in time. We combine temporally aligned visual and audio features extracted using pretrained encoders through attention based adaptive fusion, followed by Transformer based temporal modelling. 
+  link: 
     url: https://arXiv.org/abs/2611.28080
     display: arXiv preprint arXiv 2611.28080.
   highlight: 0
