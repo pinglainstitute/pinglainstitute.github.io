@@ -183,7 +183,7 @@
   description: 
   authors: Li, J.,Chandra, R.
   link: In this study, we develop a framework for multimodal video understanding that classifies violence severity, predicts multiple violence types, and locates violent events in time. We combine temporally aligned visual and audio features extracted using pretrained encoders through attention based adaptive fusion, followed by Transformer based temporal modelling. 
-    url: https://doi.org/10.48550/arXiv.2611.28080
+    url: https://arXiv.org/abs/2611.28080
     display: arXiv preprint arXiv 2611.28080.
   highlight: 0
   preprint: 1
