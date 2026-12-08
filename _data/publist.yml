@@ -178,6 +178,16 @@
   highlight: 0
   preprint: 0
 
+- title: "SOM-Gold: Comparative Representation Learning Framework for Hyperspectral Mineral Exploration"
+  image:
+  description: In this paper, we present a comparative representation learning framework for hyperspectral mineral exploration, comparing SOMs with selected dimensionality reduction methods combined with k-means clustering.
+  authors: Wang, C., Bansal, A., Farahbakhsh, E., & Chandra, R. 
+  link: 
+    url: https://doi.org/10.48550/arXiv.2612.02464
+    display: SOM-Gold: Comparative Representation Learning Framework for Hyperspectral Mineral Exploration. arXiv preprint
+  highlight: 0
+  preprint: 1
+
 - title: "Multimodal Violence Understanding and Temporal Retrieval in Movies with Adaptive Audio-Visual Fusion"
   image:
   description: In this study, we develop a framework for multimodal video understanding that classifies violence severity, predicts multiple violence types, and locates violent events in time. We combine temporally aligned visual and audio features extracted using pretrained encoders through attention based adaptive fusion, followed by Transformer based temporal modelling. 
