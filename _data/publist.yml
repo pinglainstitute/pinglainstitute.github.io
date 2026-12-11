@@ -1,3 +1,13 @@
+- title: "Detecting LLM Jailbreak Prompts with Fine-Tuned BERT Models In: Liu, F., Luo, Y., Zhang, J., Ye, Z., Shi, Z., Cao, J. (eds) AI 2026: Advances in Artificial Intelligence. AI 2026."
+  image:
+  authors: Hawkins, J., Pramar, A., Beard, R., Chandra, R. 
+  description:
+  link:
+    url: https://doi.org/10.1007/978-981-92-8964-6_50
+    display: Lecture Notes in Computer Science(), vol 17354. Springer, Singapore.
+  highlight:
+  preprint: 0
+ 
 - title: "Krishna's Art of War"
   image:
   authors: Sushrut Badhe,  Lt Col Makarand Alur (Retd.)
